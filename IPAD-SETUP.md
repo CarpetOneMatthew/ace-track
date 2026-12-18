@@ -1,6 +1,6 @@
 # Ace Track — iPad setup guide
 
-App address: **https://carpetonerd.ca/ace-track/**
+App address: **[app address — to be decided]**
 
 The iPad needs internet only during this setup. After Part 2 it can stay in airplane mode for good.
 Customer names and payouts are stored only on the iPad and erased every day at 5:00 AM. Nothing is ever sent anywhere.
@@ -40,7 +40,7 @@ Customer names and payouts are stored only on the iPad and erased every day at 5
 
 ## Part 2 — Install Ace Track
 
-1. Open **Safari** and go to **https://carpetonerd.ca/ace-track/**
+1. Open **Safari** and go to **[app address — to be decided]**
 2. Wait until the badge in the top-right corner says **Ready for offline ✓**.
 3. Tap the **Share** button (square with an arrow) → **Add to Home Screen** → **Add**.
 4. Open **Ace Track from the home screen**, not from Safari. Wait for **Ready for offline ✓** again, because the home-screen app keeps its own copy.
@@ -96,5 +96,5 @@ Today's customers are not lost during an update. They're only erased at 5:00 AM 
 ## Practice / training
 
 On any computer or phone with internet, open
-**https://carpetonerd.ca/ace-track/?demo**
+**[app address — to be decided]?demo**
 to load 50 made-up customers to practise with. Don't do this on the cage iPad.
